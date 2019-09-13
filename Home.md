@@ -1,5 +1,7 @@
 Welcome to the movies_grossing_vs_ratings wiki!
+
 This is how the sites I had gathered the data from calculates their scores.
+
 Imdb Scores: 
 "All the registered members of IMDb can cast their votes/ratings for any movie. IMDb takes all the individual votes cast by the registered users and uses them to calculate a single rating.The formula for calculating the Top Rated 250 Titles gives a true Bayesian estimate:
  weighted rating (WR) = (v ÷ (v+m)) × R + (m ÷ (v+m)) × C where:
